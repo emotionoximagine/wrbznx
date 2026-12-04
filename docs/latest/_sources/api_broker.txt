@@ -1,0 +1,14 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+Broker API
+----------
+
+Broker is the Parent Class of Algo, which, in turn, is the
+Parent Class for your strategies. All the following methods
+are available from within your strategy via
+``self.MethodName(...)```.
+
+
+.. autoclass:: qtpylib.broker.Broker
+    :members: run
+    :member-order: bysource
+
